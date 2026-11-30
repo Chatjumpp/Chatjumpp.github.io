@@ -1,6 +1,6 @@
 # ChatJump — website
 
-Source of https://chatjump.github.io: the home page and the privacy policy of the ChatJump
+Source of https://chatjumpp.github.io: the home page and the privacy policy of the ChatJump
 browser extension.
 
 - `index.html` — home page
