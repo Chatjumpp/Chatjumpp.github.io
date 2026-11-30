@@ -1,1 +1,59 @@
-Hi
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatJump</title>
+<meta name="description" content="ChatJump: jump to any question in a long ChatGPT conversation.">
+<link rel="icon" href="assets/icon-128.png">
+<style>
+:root { color-scheme: light dark; --accent: #10a37f; --muted: #5b6b65; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Ubuntu, sans-serif; color: #1a1a1a; background: #fff; }
+@media (prefers-color-scheme: dark) { body { color: #ececec; background: #171717; } :root { --muted: #a3b3ad; } code { background: #2a2a2a !important; } }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header.top { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; }
+header.top img { width: 32px; height: 32px; border-radius: 8px; }
+header.top a { color: inherit; text-decoration: none; }
+nav { margin-left: auto; display: flex; gap: 18px; font-weight: 500; font-size: 15px; }
+nav a { color: var(--muted); text-decoration: none; } nav a:hover { color: var(--accent); }
+h1 { font-size: 34px; line-height: 1.2; margin: 40px 0 8px; }
+h2 { font-size: 21px; margin-top: 32px; }
+p.lead { font-size: 19px; color: var(--muted); margin-top: 0; }
+a { color: var(--accent); }
+code { background: #f2f2f2; padding: 1px 5px; border-radius: 4px; font-size: .92em; }
+.cta { display: inline-block; margin: 18px 0 8px; padding: 10px 18px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+.cta.soon { background: #9fb8b0; cursor: default; }
+img.preview { width: 100%; border-radius: 14px; margin: 24px 0; box-shadow: 0 14px 40px rgba(0,0,0,.15); }
+ul.features li { margin: 6px 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid rgba(127,127,127,.25); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body><main>
+<header class="top"><a href=""><img src="assets/icon-128.png" alt=""></a><a href="">ChatJump</a>
+<nav><a href="privacy/">Privacy</a><a href="https://github.com/chatjump/chatjump.github.io/issues">Support</a></nav></header>
+
+<h1>Jump to any question in a long ChatGPT conversation</h1>
+<p class="lead">ChatJump lists every question of the conversation you are reading. One click
+takes you to it, or shows it with its answer, rendered exactly like ChatGPT.</p>
+<span class="cta soon">Chrome Web Store: coming soon</span>
+<img class="preview" src="assets/preview.png" alt="ChatJump's list of questions next to a ChatGPT conversation">
+<h2>Features</h2>
+<ul class="features">
+<li>A floating button with the number of questions; drag it where you like.</li>
+<li>A live list of the questions; open any exchange in a side panel or a modal.</li>
+<li>Code, tables and math keep ChatGPT's rendering; code blocks get a Copy button.</li>
+<li>"Go to message" scrolls ChatGPT to the original message.</li>
+<li>Pin an exchange in its own window.</li>
+<li>Long conversations: "Load all" lists the whole conversation, even the parts ChatGPT has not loaded.</li>
+<li>Works in normal conversations, Projects and GPTs, logged in or not.</li>
+</ul>
+<h2>Private by design</h2>
+<p>Nothing is sent anywhere: no account, no analytics, no network requests. Only your
+settings are stored, on your device. Read the <a href="privacy/">privacy policy</a>.</p>
+<h2>Support</h2>
+<p>Found a problem, or ChatGPT changed and ChatJump stopped working?
+<a href="https://github.com/chatjump/chatjump.github.io/issues">Open an issue</a>.</p>
+
+<footer>ChatJump is an independent project, not affiliated with OpenAI. ChatGPT is a trademark of OpenAI.</footer>
+</main></body></html>
